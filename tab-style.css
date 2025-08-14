@@ -1,0 +1,89 @@
+nav .container ul {
+  display: none;
+}
+nav .container .log {
+  display: none;
+}
+nav .container .nav-menu {
+  display: block;
+}
+header .container h1 {
+  gap: 24px;
+  letter-spacing: -2;
+}
+
+section .container {
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+section .container .blog-base {
+  width: 100%;
+  margin-bottom: 8px;
+}
+section .container .blog-vertical {
+  width: 100%;
+}
+
+.welc {
+  flex-direction: column;
+  justify-content: center;
+  padding: 0;
+}
+.welc-txt {
+  width: 100%;
+  margin-bottom: 24px;
+}
+.welc-search {
+  width: 100%;
+}
+
+.posts-container .post {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+}
+
+  .scnd-welc .container .content {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+
+  .scnd-welc h2 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+
+  
+  footer .container .footer-main {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-left: 16px;
+    padding-right: 16px;
+    text-align: left;
+  }
+
+  footer .container .footer-main .list:first-child {
+    width: 100%;
+    margin-bottom: 24px;
+  }
+
+  footer .container .footer-main .list:first-child .input-group {
+    display: flex;
+    max-width: 400px;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  footer .container .footer-main .list {
+    width: 33.33%;
+    padding: 0 10px;
+  }
+
+  footer .container .footer-main ul {
+    padding-left: 0;
+  }

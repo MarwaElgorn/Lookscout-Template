@@ -1,0 +1,95 @@
+nav .container ul {
+    display: none;
+}
+nav .container .log{
+    display: none;
+}
+nav .container .nav-menu{
+    display: block;
+}
+header .container h1{
+ letter-spacing: -2;
+ font-size: 36px;
+ font-weight: 600px;
+ line-height: 44px;
+}
+
+section .container{
+    flex-direction: column;
+    justify-content: space-between;
+}
+section .container img{
+    width: 100%;
+}
+
+section .container .blog-base{
+width: 100%;
+margin-bottom: 16px;
+}
+section .container .blog-base .blog-txt{
+    width: 100%;
+}
+section .container .blog-vertical{
+width: 100%;
+justify-content: center;
+}
+
+section .container .blog-vertical .blogImg{
+    flex-direction: column;
+  justify-content: center;
+  width: 100%;
+}
+section .container .blog-vertical .blog-txt {
+    width: 100%;
+}
+.welc-search input{
+    width: 90%;
+    text-align: center;
+    margin-bottom: 16px;
+}
+.welc-search button{
+    width: 90%;
+    text-align: center;
+    padding: 12px;
+    margin-bottom: 16px;
+}
+
+.posts-container .post {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+}
+ .scnd-welc .container .content {
+    max-width: 100%;
+    padding: 0 12px;
+  }
+
+  .scnd-welc h2 {
+    font-size: 22px;
+    line-height: 30px;
+  }
+
+  .scnd-welc button {
+    width: 100%;
+    padding: 12px;
+  }
+
+
+   footer .container .footer-main {
+    flex-wrap: wrap;
+  }
+
+  footer .container .footer-main .list {
+    width: 50%; 
+    padding: 15px;
+  }
+
+  footer .container .footer-main > :first-child {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  footer .container .footer-main :first-child .input-group {
+    max-width: 100%;
+  }
